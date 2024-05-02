@@ -1,1 +1,0 @@
-## Normal Vector(법선 벡터)
