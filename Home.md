@@ -8,7 +8,7 @@
 6. [[Point Cloud Registration|PointCloudRegistration]]
    1. Initial registration
    2. Refine registration, Iterative Closest Point (ICP)
-7. ARKit
+7. [[ARKit | ARKit]]
    1.  color and depth frame
    2.  tracking and detection world
 8.  SLAM
@@ -19,7 +19,7 @@
     2.  Pixel spacing, Slice thickness
     3.  Image Orientation (Patient)
     4.  Patient Position
-12. Restful API(Web API)
+12. [[Restful API(Web API)|RestfulAPI]]
 13. ASP .NET
 14. Docker
 15. ORM(Object Relational Mapping), code first schema
