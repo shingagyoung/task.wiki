@@ -5,17 +5,21 @@
 
 1. Anatomical Position: 얼굴, 발가락과 손바닥이 앞을 향해있는 자세.
 
+<p align="center">
 <img src="https://www.visiblebody.com/hs-fs/hubfs/position1.png?width=515&name=position1.png" width=300 height=200></img>
+</p>
 
 2. Prone position: 얼굴이 아래를 향해있는 자세.
 
+<p align="center">
 <img src="https://www.visiblebody.com/hs-fs/hubfs/position3.png?width=515&name=position3.png" width=300 height=200></img>
-
+</p>
 
 3. Supine position: 얼굴이 위를 향해있는 자세.
-   
-<img src="https://www.visiblebody.com/hs-fs/hubfs/position2.png?width=515&name=position2.png" width=300 height=200></img>
 
+<p align="center">
+<img src="https://www.visiblebody.com/hs-fs/hubfs/position2.png?width=515&name=position2.png" width=300 height=200></img>
+</p>
 
 ### Anatomical Directions
 
@@ -27,7 +31,9 @@
 | 정중면(median plane)과의 거리|  Medial, Ulnar, Tibial   | Lateral, Radial, Fibular |
 | 팔다리 부분 |  Proximal   | Distal |
 
+<p align="center">
 <img src="https://postfiles.pstatic.net/MjAxODA2MDVfMTgy/MDAxNTI4MTY0NTkzNzIx.y1ScNCALnIBfg1q1V8pKaFVn31tLcwCf3_RKfIha-0Yg.SnTG7r1Y4PCa0iGZNbcrtAeXDzv0ZjjnSse_9sgsl-og.PNG.bagj97/PositionDirection_1.png?type=w773" width=300 height=350> </img>
+</p>
 
 ---
 #### Reference

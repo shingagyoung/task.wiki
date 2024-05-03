@@ -3,7 +3,9 @@
 
 의료의 품질 확보, 조사, 교육, 트레이닝 등의 용도로 사용된다.  
 
+<p align="center">
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrZQ8s4wOhalxHooS4mBHzLB7elQ6u_Mk7tswdAfd-vyrab1bgCKKgitsVOTFvGc6maxg&usqp=CAU"> </img>
+</p>
 
 ---
 #### Reference
