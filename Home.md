@@ -1,28 +1,28 @@
 #### OJT task list
 
 1. [[Normal Vector|NormalVector]]
-2. Transform Matrix(4x4)
-3. Image Segmentation
-4. Image Registration
-5. Point Cloud
-6. Point Cloud Registration
-7. Initial registration
-8. Refine registration, Iterative Closest Point (ICP)
-9. ARKit
-10. color and depth frame
-11. tracking and detection world
-12. SLAM
-13. Anatomical positions(planes) and directions
-14. NRRD data format
-15. DICOM, DICOM tags
-16. Coordinate system for medical imaging (LPS, RAS, ..)
-17. Pixel spacing, Slice thickness
-18. Image Orientation (Patient)
-19. Patient Position
-20. Restful API(Web API)
-21. ASP .NET
-22. Docker
-23. ORM(Object Relational Mapping), code first schema
-24. AR / VR / XR
-25. Medical Phantom
-26. Depth Camera
+2. [[Transform Matrix(4x4)|TransformMatrix]]
+3. [[Image Segmentation|ImageSegmentation]]
+4. [[Image Registration|ImageRegistration]]
+5. [[Point Cloud|PointCloud]]
+6. [[Point Cloud Registration|PointCloudRegistration]]
+   1. Initial registration
+   2. Refine registration, Iterative Closest Point (ICP)
+7. ARKit
+   1.  color and depth frame
+   2.  tracking and detection world
+8.  SLAM
+9.  Anatomical positions(planes) and directions
+10. NRRD data format
+11. DICOM, DICOM tags
+    1.  Coordinate system for medical imaging (LPS, RAS, ..)
+    2.  Pixel spacing, Slice thickness
+    3.  Image Orientation (Patient)
+    4.  Patient Position
+12. Restful API(Web API)
+13. ASP .NET
+14. Docker
+15. ORM(Object Relational Mapping), code first schema
+16. AR / VR / XR
+17. Medical Phantom
+18. Depth Camera
