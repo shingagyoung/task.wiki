@@ -14,7 +14,7 @@
 8. [[SLAM | SLAM]]
 9. [[Anatomical positions(planes) and directions | AnatomicalPositionsAndDirections]]
 10. [[NRRD data format | NRRD]]
-11. DICOM, DICOM tags
+11. [[DICOM, DICOM tags | DICOM]]
     1.  Coordinate system for medical imaging (LPS, RAS, ..)
     2.  Pixel spacing, Slice thickness
     3.  Image Orientation (Patient)
