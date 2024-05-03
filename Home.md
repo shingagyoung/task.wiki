@@ -20,7 +20,7 @@
     3.  Image Orientation (Patient)
     4.  Patient Position
 12. [[Restful API(Web API)|RestfulAPI]]
-13. [[ASP.NET | ASPNET]]
+13. [[ASP.NET | AspNET]]
 14. [[Docker | Docker]]
 15. [[ORM(Object Relational Mapping), code first schema | ORM]]
 16. [[AR / VR / XR| AR_VR_XR]]

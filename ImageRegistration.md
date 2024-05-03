@@ -33,7 +33,9 @@
 
 3. 다른 환자의 동일한 모달
    : 기존에 존재하는 라벨 정보를 활용하여 라벨이 없는 새로운 영상에 라벨을 추가할 수 있음.
-     
+   <p align="center">
+    <img src="https://images.velog.io/images/khp3927/post/082ec579-2b77-4bb7-836c-fbe20a8f2f0b/Untitled%20(3).png" width=300px height=150px>
+   </p>
 
 ---
 #### Reference
