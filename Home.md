@@ -22,7 +22,7 @@
 12. [[Restful API(Web API)|RestfulAPI]]
 13. [[ASP.NET | ASPNET]]
 14. [[Docker | Docker]]
-15. ORM(Object Relational Mapping), code first schema
-16. AR / VR / XR
+15. [[ORM(Object Relational Mapping), code first schema | ORM]]
+16. [[AR / VR / XR| AR_VR_XR]]
 17. [[Medical Phantom | MedicalPhantom]]
-18. Depth Camera
+18. [[Depth Camera | DepthCamera]]
