@@ -11,8 +11,8 @@
 7. [[ARKit | ARKit]]
    1.  color and depth frame
    2.  tracking and detection world
-8.  SLAM
-9.  Anatomical positions(planes) and directions
+8. [[SLAM | SLAM]]
+9. [[Anatomical positions(planes) and directions | AnatomicalPositionsAndDirections]]
 10. NRRD data format
 11. DICOM, DICOM tags
     1.  Coordinate system for medical imaging (LPS, RAS, ..)
@@ -24,5 +24,5 @@
 14. Docker
 15. ORM(Object Relational Mapping), code first schema
 16. AR / VR / XR
-17. Medical Phantom
+17. [[Medical Phantom | MedicalPhantom]]
 18. Depth Camera
