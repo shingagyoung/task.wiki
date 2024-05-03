@@ -40,3 +40,7 @@
 - https://www.visiblebody.com/blog/anatomy-and-physiology-anatomical-position-and-directional-terms
 - https://www.osmosis.org/answers/anatomical-position
 - https://blog.naver.com/bagj97/221217965650
+
+<!--
+anatomical plane 정보 추가하기.
+-->
