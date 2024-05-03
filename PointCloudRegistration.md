@@ -1,2 +1,4 @@
-### PointCloudRegistration
-#### 두 Point Cloud를 정렬하는 공간 변환을 찾는 과정.
+### Point Cloud Registration
+#### 여러 좌표계 상의 포인트들을 공통의 좌표계에 정렬하는 방식을 의미.
+
+
