@@ -17,8 +17,9 @@ NRRD 파일의 가장 첫째줄에는 "NRRD000X" 형식의 단어를 적게되�
 
 *Raster data: 규칙적인 픽셀 크기를 가진 격자형 데이터. 격자의 이미지를 집합으로 모아서 형상을 시각화한다.
 
+<p align="center">
 <img src="https://docs.qgis.org/2.18/ko/_images/raster_dataset.png" width=200 height=200> </img>
-
+</p>
 
 ---
 #### Reference

@@ -3,7 +3,9 @@
 
 API는 두 컴퓨터 시스템이 인터넷을 통해 정보를 교환하기 위해서 사용하는 인터페이스이다. REST 아키텍처는 아래 6가지 디자인 원칙을 준수하여 만들어진 API를 지칭한다.
 
-![API](https://devhub.in.th/media/cover/api_application_programming_interface.jpg)
+<p align="center">
+<img src="https://devhub.in.th/media/cover/api_application_programming_interface.jpg" width=300 height=200> </img>
+</p>
 
 1. 균일한 인터페이스: 요청이 어디에서 오는 지와 무관하게 동일한 리소스에 대한 모든 API요청은 동일하게 보여야 한다. 
 2. 클라이언트-서버 decoupling: 클라이언트와 서버 애플리케이션은 서로 독립적이어야 한다.

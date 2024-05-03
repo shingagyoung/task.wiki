@@ -10,7 +10,3 @@
 ---
 #### Reference
 - https://kr.mathworks.com/discovery/slam.html
-
-<!--
-image 깨짐 확인
--->

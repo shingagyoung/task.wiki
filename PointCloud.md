@@ -6,10 +6,10 @@
 포인트 클라우드는 현실에서 3D 공간 정보를 수집할 때 얻을 수 있는 가장 기본적인 형태이다.
 
 
-<center>
+<p align="center">
 <img src="https://shorturl.at/sAJNX" class="center">
 </img>
-</center>
+</p>
 
  3차원 공간을 표현할 수 있는 센서들은  위치 정보를 가진 수많은 점들을 모아서 공간을 표현한다. 각각의 포인트들은 보통 X, Y, Z 좌표로 정의되며, 종종 사물의 표면을 나타내기 위해 사용되기도 한다. 포인트의 RGB 값도 같이 레코드하여 색상 정보도 추가할 수 있다. 포인트 클라우드는 3D 스캐너, Lidar cencor, RGB-D censor 등을 통해 생성할 수 있다. Surface reconstruction과 같은 처리를 통해 매쉬 모델, CAD 모델등으로 변환이 가능하다.
 
