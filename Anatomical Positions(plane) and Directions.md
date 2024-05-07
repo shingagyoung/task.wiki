@@ -44,13 +44,13 @@
 </img>
 </p>
 
-1. Sagittal plane:
+1. Sagittal(longitudinal) plane:
    인체를 좌우 수직으로 나누는 plane.
 
-2. Coronal plane:
+2. Coronal(frontal) plane:
    인체를 수직으로 나누는 plane이나 Sagittal plane에 직교한다.
 
-3. Transverse plane:
+3. Transverse(axial, horizontal) plane:
    인체를 수평으로 나누는 plane. 신체를 상단(superior)과 하단(inferior) 부분으로 나눈다.
 
 ---
