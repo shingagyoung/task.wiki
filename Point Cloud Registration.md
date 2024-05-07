@@ -15,7 +15,7 @@ Initial, Refine registration
 3. **Iterative Closest Point (ICP)**: 서로 다른 두 개의 point cloud를 정합시키는 대표적인 알고리즘. 
 
 <p align="center">
-<img src="https://www.researchgate.net/profile/Thomas-Puiseux/publication/342778482/figure/fig23/AS:911012739969025@1594213771290/Illustration-of-the-Iterative-closest-Point-algorithm-procedure-Note-that-a-prior-step.png" width=400 height=300 class=center> </img>
+<img src="https://www.mdpi.com/energies/energies-13-05939/article_deploy/html/images/energies-13-05939-g001.png" width=400 height=300 class=center> </img>
 <p align="center">
 Iteration을 거치며 두 point cloud를 정합하는 과정
 </p>
@@ -27,4 +27,4 @@ Iteration을 거치며 두 point cloud를 정합하는 과정
 - https://define.tistory.com/entry/Iterative-Closest-Point
 - https://www.researchgate.net/figure/Illustration-of-the-pipeline-for-point-cloud-alignment-a-Initial-matches-found-using-the_fig6_337930855
 - https://discuss.luxonis.com/d/1381-multi-device-point-cloud-alignment
-  
+- https://www.mdpi.com/1424-8220/20/14/4032
