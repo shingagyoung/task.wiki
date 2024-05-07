@@ -1,5 +1,5 @@
 ### DICOM(Digital Imaging and Communications in Medicine), DCIOM tags
-#### - DIGCOM: 스캐너, 워크스테이션, 서버와 같은 기기 간 의료 영상과 해당 영상의 메타데이터가 저장 및 전송되는 방법을 설명하는 표준.
+#### - DICOM: 스캐너, 워크스테이션, 서버와 같은 기기 간 의료 영상과 해당 영상의 메타데이터가 저장 및 전송되는 방법을 설명하는 표준.
 
 #### - DICOM tags: 특성을 나타내는 태그이며 16진수이고 (XXXX,XXXX)의 형태로 되어있다. DICOM Group Number와 DICOM Element Number로 분류되기도 한다.
 
