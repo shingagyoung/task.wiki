@@ -67,4 +67,5 @@ DICOM을 사용하면 영상 볼륨과 환자 데이터를 단일 데이터 저�
 - https://tistory.hu-nie.com/entry/DICOM%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83-1
 - https://4263.tistory.com/entry/%EB%AA%A8%EB%8B%AC%EB%A6%AC%ED%8B%B0Modality
 - https://hippo0718.tistory.com/3
-- 
+- https://dicom.innolitics.com/ciods/ct-image/general-series/00185100
+  
