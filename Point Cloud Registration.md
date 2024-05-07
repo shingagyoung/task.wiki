@@ -33,4 +33,4 @@
 - https://define.tistory.com/entry/Iterative-Closest-Point
 - https://www.researchgate.net/figure/Illustration-of-the-pipeline-for-point-cloud-alignment-a-Initial-matches-found-using-the_fig6_337930855
 - https://discuss.luxonis.com/d/1381-multi-device-point-cloud-alignment
-- 
+  
