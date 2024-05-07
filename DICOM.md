@@ -15,13 +15,18 @@ DICOM을 사용하면 영상 볼륨과 환자 데이터를 단일 데이터 저�
      - Axial plane: 머리 부분(Superior)을 발 부분(Inferior)과 나누는 바닥과 평행한 plane.
      - Coronal plane: 인체의 앞 부분과 뒷 부분을 나누는 바닥과 수직한 plane.
      - Sagittal plane: 인체의 좌측과 우측을 나누는 바닥과 수직한 plane. Patient coordinate system이라고 불리기도 한다.
-   - Medical coordinate system:
+   - Medical coordinate system: Anatomy에 따른 이미지의 coordinate system을 의미한다. 의료용 스캐너는 좌측 상단에서부터 시작하는 배열을 만든다. 
+
+<p align="center">
+<img src="https://www.slicer.org/w/img_auth.php/thumb/d/de/Image_Coordinats.png/300px-Image_Coordinats.png" width=300 height=300 class=center> </img>
+</p>
+
+
   
  - 의료 장비마다 각각 3D basis에 대한 정의가 다르나, 대표적으로 LPS나 RAS를 따른다. 
    - LPS(Left, Posterior, Superior)는 DICOM 이미지와 ITK toolkit에서 사용된다. LPS는 우측에서 좌측, 전방에서 후방, 하단부에서 상단부로 향하는 방향을 갖는다. 
 
     - RAS(Right, Anterior, Superior)는 3D Slicer에서 사용되며 좌측에서 우측, 후방에서 전방, 하단부에서 상단부로 향하는 방향을 갖는다. 
-
 
 2.  Pixel spacing, Slice thickness
 - Pixel spacing: Pixel spacing은 이차원 상 픽셀의 중앙지점 간의 거리를 의미한다. Spacing은 방향에 따라서 column과 row로 구분된다.
@@ -58,12 +63,12 @@ DICOM을 사용하면 영상 볼륨과 환자 데이터를 단일 데이터 저�
 </p>
 
 
-
 *모달리티: 이미지, 영상 획득 장비. CT, PET, MRI, X선, 초음파와 같은 방사선 영상 모달리티 포함.
 
 ---
 #### Reference
 - https://kr.mathworks.com/discovery/dicom.html
+- https://www.slicer.org/wiki/Coordinate_systems#Image_coordinate_system
 - https://tistory.hu-nie.com/entry/DICOM%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83-1
 - https://4263.tistory.com/entry/%EB%AA%A8%EB%8B%AC%EB%A6%AC%ED%8B%B0Modality
 - https://hippo0718.tistory.com/3
