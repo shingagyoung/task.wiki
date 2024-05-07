@@ -7,9 +7,12 @@
     
 <p align="center">
 <img src="https://www.researchgate.net/publication/337930855/figure/fig6/AS:941770540068864@1601547002057/Illustration-of-the-pipeline-for-point-cloud-alignment-a-Initial-matches-found-using-the.png" width=300 height=200 class=center> </img>
+<p align="center">
+Initial, Refine registration
+</p>
 </p>
 
-1. **Iterative Closest Point (ICP)**: 서로다른 두 개의 point cloud를 정합시키는 대표적인 알고리즘. 
+3. **Iterative Closest Point (ICP)**: 서로다른 두 개의 point cloud를 정합시키는 대표적인 알고리즘. 
 
 <p align="center">
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F5Wa3H%2Fbtrc7mwjiJM%2FNbZQnUKP9vNUAQUgCfJok0%2Fimg.png" width=300 height=200 class=center> </img>
