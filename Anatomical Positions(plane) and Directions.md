@@ -1,4 +1,4 @@
-### Anatomical Positions And Directions
+### Anatomical Positions(plane) And Directions
 #### 인체의 부위와 구조에 대해서 통일되게 기술하기 위해 사용되는 자세와 방향을 의미.
 
 ### Anatomical Positions

@@ -10,17 +10,15 @@ DICOM을 사용하면 영상 볼륨과 환자 데이터를 단일 데이터 저�
 1.  Coordinate system for medical imaging (LPS, RAS, ..):
    의료 분야에서는 이미지 애플리케이션에서 사용되는 세 가지 종류의 coordinate system이 있는데, 각각 world, anatomical, medical coordinate system이다.
 
-   - World: 모델이 위치해있는 Cartesian coordinate system을 의미한다. 모델 별로 각자의 좌표계가 있지만, 자세와 위치를 나타내기 위해서는 모두 동일한 world coordinate system을 이용한다.
-   - Anatomical: Anatomical coordinate system을 구성하는 공간은 인체를 나누는 세 가지 해부학적 표준 planes으로 이루어진다. 
-     - Axial plane: 머리 부분(Superior)을 발 부분(Inferior)과 나누는 바닥과 평행한 plane.
-     - Coronal plane: 인체의 앞 부분과 뒷 부분을 나누는 바닥과 수직한 plane.
-     - Sagittal plane: 인체의 좌측과 우측을 나누는 바닥과 수직한 plane. Patient coordinate system이라고 불리기도 한다.
+   - World coordinate system: 모델이 위치해있는 Cartesian coordinate system을 의미한다. 모델 별로 각자의 좌표계가 있지만, 자세와 위치를 나타내기 위해서는 모두 동일한 world coordinate system을 이용한다.
+   
+   - Anatomical coordinate system: [[Anatomical Positions(plane) And Directions 참고 | AnatomicalPositions(plane)AndDirections]]
+
    - Medical coordinate system: Anatomy에 따른 이미지의 coordinate system을 의미한다. 의료용 스캐너는 좌측 상단에서부터 시작하는 배열을 만든다. 
 
 <p align="center">
 <img src="https://www.slicer.org/w/img_auth.php/thumb/d/de/Image_Coordinats.png/300px-Image_Coordinats.png" width=300 height=300 class=center> </img>
 </p>
-
 
   
  - 의료 장비마다 각각 3D basis에 대한 정의가 다르나, 대표적으로 LPS나 RAS를 따른다. 
@@ -28,7 +26,7 @@ DICOM을 사용하면 영상 볼륨과 환자 데이터를 단일 데이터 저�
 
     - RAS(Right, Anterior, Superior)는 3D Slicer에서 사용되며 좌측에서 우측, 후방에서 전방, 하단부에서 상단부로 향하는 방향을 갖는다. 
 
-2.  Pixel spacing, Slice thickness
+1.  Pixel spacing, Slice thickness
 - Pixel spacing: Pixel spacing은 이차원 상 픽셀의 중앙지점 간의 거리를 의미한다. Spacing은 방향에 따라서 column과 row로 구분된다.
   
 <p align="center">

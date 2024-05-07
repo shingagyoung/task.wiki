@@ -12,7 +12,7 @@
    1.  color and depth frame
    2.  tracking and detection world
 8. [[SLAM | SLAM]]
-9. [[Anatomical positions(planes) and directions | AnatomicalPositionsAndDirections]]
+9. [[Anatomical positions(planes) and directions | Anatomical Positions(plane) And Directions]]
 10. [[NRRD data format | NRRD]]
 11. [[DICOM, DICOM tags | DICOM]]
     1.  Coordinate system for medical imaging (LPS, RAS, ..)
