@@ -12,7 +12,7 @@ DICOM을 사용하면 영상 볼륨과 환자 데이터를 단일 데이터 저�
 
    - World coordinate system: 모델이 위치해있는 Cartesian coordinate system을 의미한다. 모델 별로 각자의 좌표계가 있지만, 자세와 위치를 나타내기 위해서는 모두 동일한 world coordinate system을 이용한다.
    
-   - Anatomical coordinate system: [[Anatomical Positions(plane) And Directions 참고 | AnatomicalPositions(plane)AndDirections]]
+   - Anatomical coordinate system: [[Anatomical Positions(plane) And Directions 참고 | Anatomical Positions(plane) and Directions]]
 
    - Medical coordinate system: Anatomy에 따른 이미지의 coordinate system을 의미한다. 의료용 스캐너는 좌측 상단에서부터 시작하는 배열을 만든다. 
 
