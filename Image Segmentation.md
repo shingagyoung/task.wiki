@@ -12,7 +12,7 @@
 종류는 크게 Semantic Segmentation, Instance Segmentation, Panoptic Segmentation으로 나뉜다. 
 
 1. Semantic Segmantation
-   : 클래스와 카테고리로 픽셀을 구분되는 방식이다. 동일한 클래스 내의 사물을 구분하지는 못한다.
+   : 클래스와 카테고리로 픽셀을 구분하는 방식이다. 동일한 클래스 내의 사물을 구분하지는 못한다.
 
 <p align="center">
 <img src="https://nanonets.com/blog/content/images/2020/08/1_wninXztJ90h3ZHtKXCNKFA.jpeg" width= 300px height=200px>

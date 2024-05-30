@@ -81,3 +81,4 @@ DICOM을 사용하면 영상 볼륨과 환자 데이터를 단일 데이터 저�
 - https://hippo0718.tistory.com/3
 - https://dicom.innolitics.com/ciods/ct-image/general-series/00185100
 - https://kr.mathworks.com/help/medical-imaging/ug/medical-image-coordinate-systems.html
+- 좌표계: https://darkpgmr.tistory.com/77
