@@ -7,13 +7,13 @@ DICOM을 사용하면 영상 볼륨과 환자 데이터를 단일 데이터 저�
 
 #### - DICOM tags: 특성을 나타내는 태그이며 16진수이고 (XXXX,XXXX)의 형태로 되어있다. DICOM Group Number와 DICOM Element Number로 분류되기도 한다.
 
-: 나타내는 특성에는 window center, window width, rows, colums, pixel spacing 등이 있다.
-
 <p align="center">
 <img src="https://www.radiantviewer.com/dicom-viewer-manual/images/radiant_dicom_viewer_dicom_tags_window.png" width=500 height=300 class=center> </img>
 </p>
 
-1. **Coordinate system for medical imaging (LPS, RAS, ..)**:
+예시:
+
+1. **Coordinate system for medical imaging (LPS, RAS, ..) (0020,0020)**:
    의료 분야에서는 이미지 애플리케이션에서 사용되는 세 가지 종류의 coordinate system이 있는데, 각각 world(patient), medical coordinate system이다.
 
    - World(patient) coordinate system: 모델이 위치해있는 Cartesian coordinate system을 의미한다. 모델 별로 각자의 좌표계가 있지만, 자세와 위치를 나타내기 위해서는 모두 동일한 world coordinate system을 이용한다.
